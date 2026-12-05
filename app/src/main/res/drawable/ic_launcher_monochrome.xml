@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Logo Jemci (kucing berheadphone) versi satu warna untuk ikon tema Android 13+. Dibuat dari app/icon-src/icona.svg.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M33.76,29.98 C31.21,34.72 30.3,42.01 31.21,47.48 L47.89,37.91 C43.79,34.72 38.32,31.98 33.76,29.98 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M74.24,29.98 C76.79,34.72 77.7,42.01 76.79,47.48 L60.11,37.91 C64.21,34.72 69.68,31.98 74.24,29.98 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M25.92,61.16 a28.08,23.7 0 1,0 56.15,0 a28.08,23.7 0 1,0 -56.15,0 z M37.04,64.07 a6.02,3.37 0 1,0 12.03,0 a6.02,3.37 0 1,0 -12.03,0 z M58.92,64.07 a6.02,3.37 0 1,0 12.03,0 a6.02,3.37 0 1,0 -12.03,0 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M41.06,64.16 a2.92,1.82 0 1,0 5.83,0 a2.92,1.82 0 1,0 -5.83,0 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M61.11,64.16 a2.92,1.82 0 1,0 5.83,0 a2.92,1.82 0 1,0 -5.83,0 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M21.0,61.16 a4.56,8.66 0 1,0 9.12,0 a4.56,8.66 0 1,0 -9.12,0 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M77.88,61.16 a4.56,8.66 0 1,0 9.12,0 a4.56,8.66 0 1,0 -9.12,0 z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26.01,53.86 C22.82,15.58 85.18,15.58 81.99,53.86"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.19" />
+</vector>

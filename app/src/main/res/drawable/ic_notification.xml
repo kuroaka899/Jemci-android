@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Logo Jemci untuk notifikasi: putih polos, Android hanya memakai alpha-nya.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:rotation="-24" android:pivotX="54" android:pivotY="55">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M10,55 a44,14 0 1,0 88,0 a44,14 0 1,0 -88,0 z"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="3.4" />
+    </group>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M35,73 a7.5,6.2 0 1,0 15,0 a7.5,6.2 0 1,0 -15,0 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M57,67 a7.5,6.2 0 1,0 15,0 a7.5,6.2 0 1,0 -15,0 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M47.6,37 L50.6,36.4 L50.6,73 L47.6,73 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M69.6,31 L72.6,30.4 L72.6,67 L69.6,67 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M47.6,35.2 L72.6,29.2 L72.6,37.6 L47.6,43.6 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,24 l1.6,4.2 l4.2,1.6 l-4.2,1.6 l-1.6,4.2 l-1.6,-4.2 l-4.2,-1.6 l4.2,-1.6 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M88,78 l1.2,3 l3,1.2 l-3,1.2 l-1.2,3 l-1.2,-3 l-3,-1.2 l3,-1.2 z" />
+</vector>

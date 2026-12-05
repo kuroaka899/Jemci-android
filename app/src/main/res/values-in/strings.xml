@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="good_morning">Selamat pagi</string>
+    <string name="good_afternoon">Selamat siang</string>
+    <string name="good_evening">Selamat malam</string>
+    <string name="settings">Pengaturan</string>
+    <string name="library">Pustaka</string>
+    <string name="search">Cari</string>
+    <string name="account">Akun</string>
+    <string name="queue">Antrean</string>
+    <string name="lyrics">Lirik</string>
+    <string name="playlists">Playlist</string>
+    <string name="liked_songs">Lagu yang Disukai</string>
+    <string name="back">Kembali</string>
+    <string name="close">Tutup</string>
+    <string name="skip">Lewati</string>
+    <string name="next_step">Berikutnya</string>
+    <string name="copy">Salin</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="clear">Hapus</string>
+    <string name="karaoke">Karaoke</string>
+    <string name="translation">Terjemahan</string>
+    <string name="accent_title">Warna tema</string>
+    <string name="search_prompt">Cari sesuatu untuk didengarkan</string>
+    <string name="search_placeholder">Lagu, artis, album, playlist</string>
+    <string name="queue_empty">Antrean kosong</string>
+    <string name="queue_now_playing">Sedang diputar</string>
+    <string name="queue_next_up">Berikutnya</string>
+    <string name="queue_clear">Hapus</string>
+    <string name="queue_play_next">Putar berikutnya</string>
+    <string name="queue_remove">Hapus</string>
+    <string name="eq_flat">Normal</string>
+    <string name="eq_bass_boost">Bass Boost</string>
+    <string name="eq_vocal">Vokal</string>
+    <string name="eq_treble_boost">Treble Boost</string>
+    <string name="eq_soft">Lembut</string>
+    <string name="page_theme">Tema</string>
+    <string name="page_theme_summary">Warna aksen dan tampilan</string>
+    <string name="page_support">Dukungan</string>
+    <string name="page_support_summary">Bantuan dan laporan masalah</string>
+</resources>

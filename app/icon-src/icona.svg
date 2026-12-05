@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0.85" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#5a9a9d"/>
+      <stop offset="0.45" stop-color="#1b4f5a"/>
+      <stop offset="1" stop-color="#0f1f2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
+
+  <!-- sound waves -->
+  <g fill="none" stroke="#9fd3d0" stroke-width="12" stroke-linecap="round" opacity="0.85">
+    <path d="M112 520 Q78 590 112 660"/>
+    <path d="M66 480 Q16 590 66 700"/>
+    <path d="M912 520 Q946 590 912 660"/>
+    <path d="M958 480 Q1008 590 958 700"/>
+  </g>
+
+  <!-- music notes -->
+  <g fill="#9fd3d0">
+    <g transform="translate(150 170) rotate(-12)">
+      <ellipse cx="0" cy="40" rx="20" ry="15"/>
+      <rect x="14" y="-30" width="8" height="70"/>
+      <path d="M22 -30 Q52 -18 44 10 Q38 -4 22 -8Z"/>
+    </g>
+    <g transform="translate(850 200) rotate(10) scale(1.2)">
+      <ellipse cx="0" cy="40" rx="20" ry="15"/>
+      <rect x="14" y="-30" width="8" height="70"/>
+      <path d="M22 -30 Q52 -18 44 10 Q38 -4 22 -8Z"/>
+    </g>
+    <circle cx="905" cy="860" r="14" opacity="0.8"/>
+    <circle cx="130" cy="840" r="20" opacity="0.8"/>
+  </g>
+
+  <g stroke="#2e2b2f" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ears -->
+    <path d="M290 248 C262 300 252 380 262 440 L445 335 C400 300 340 270 290 248Z" fill="#9b9ba0" stroke-width="14"/>
+    <path d="M734 248 C762 300 772 380 762 440 L579 335 C624 300 684 270 734 248Z" fill="#9b9ba0" stroke-width="14"/>
+    <path d="M312 300 C300 340 298 380 302 400 L385 345 C360 325 335 310 312 300Z" fill="#f0a8ad" stroke="none"/>
+    <path d="M712 300 C724 340 726 380 722 400 L639 345 C664 325 689 310 712 300Z" fill="#f0a8ad" stroke="none"/>
+
+    <!-- head -->
+    <ellipse cx="512" cy="590" rx="308" ry="260" fill="#9b9ba0" stroke-width="14"/>
+
+    <!-- headphone band -->
+    <path d="M205 510 C170 90 854 90 819 510" fill="none" stroke="#2e2b2f" stroke-width="58"/>
+    <path d="M205 510 C170 90 854 90 819 510" fill="none" stroke="#ff7a59" stroke-width="34"/>
+
+    <!-- forehead stripes -->
+    <g fill="#3d3c44" stroke="none">
+      <path d="M472 375 L492 375 L488 440 Q480 448 474 440Z"/>
+      <path d="M516 375 L538 375 L534 440 Q524 450 518 440Z"/>
+      <path d="M558 368 L580 368 L574 438 Q566 446 560 438Z"/>
+    </g>
+
+    <!-- side patches -->
+    <ellipse cx="270" cy="600" rx="31" ry="47" fill="#3d3c44" stroke="none" transform="rotate(8 270 600)"/>
+    <ellipse cx="754" cy="610" rx="31" ry="47" fill="#3d3c44" stroke="none" transform="rotate(-8 754 610)"/>
+
+    <!-- muzzle -->
+    <g fill="#f3f0ea" stroke="none">
+      <rect x="318" y="530" width="388" height="120"/>
+      <ellipse cx="512" cy="660" rx="200" ry="150"/>
+    </g>
+
+    <!-- cheeks -->
+    <circle cx="320" cy="660" r="26" fill="#f0a8ad" stroke="none" opacity="0.6"/>
+    <circle cx="704" cy="660" r="26" fill="#f0a8ad" stroke="none" opacity="0.6"/>
+
+    <!-- eyes -->
+    <ellipse cx="392" cy="622" rx="66" ry="37" fill="#fff" stroke="#1e1c20" stroke-width="12"/>
+    <ellipse cx="632" cy="622" rx="66" ry="37" fill="#fff" stroke="#1e1c20" stroke-width="12"/>
+    <ellipse cx="402" cy="623" rx="32" ry="20" fill="#1e1c20" stroke="none"/>
+    <ellipse cx="622" cy="623" rx="32" ry="20" fill="#1e1c20" stroke="none"/>
+    <path d="M322 573 L468 600 M702 573 L556 600" stroke="#1e1c20" stroke-width="16" fill="none"/>
+
+    <!-- nose & mouth -->
+    <path d="M490 674 L534 674 L512 696Z" fill="#7a4d55" stroke="#4a3238" stroke-width="5"/>
+    <path d="M512 696 L512 722 M449 733 Q480 752 512 722 Q544 752 575 733" fill="none" stroke="#2e2b2f" stroke-width="8"/>
+
+    <!-- ear cups -->
+    <ellipse cx="200" cy="590" rx="50" ry="95" fill="#2e2b2f" stroke="none"/>
+    <ellipse cx="200" cy="590" rx="34" ry="80" fill="#ff7a59" stroke="none"/>
+    <ellipse cx="204" cy="590" rx="14" ry="50" fill="#ffb199" stroke="none"/>
+    <ellipse cx="824" cy="590" rx="50" ry="95" fill="#2e2b2f" stroke="none"/>
+    <ellipse cx="824" cy="590" rx="34" ry="80" fill="#ff7a59" stroke="none"/>
+    <ellipse cx="820" cy="590" rx="14" ry="50" fill="#ffb199" stroke="none"/>
+
+    <!-- crown -->
+    <g transform="rotate(-5 512 310)">
+      <path d="M442 285 L478 310 L502 250 L532 308 L566 262 L586 325 L448 340Z" fill="#f4b63a" stroke-width="12"/>
+      <path d="M448 335 L582 322 L590 358 L452 378Z" fill="#e8483f" stroke-width="12"/>
+    </g>
+  </g>
+</svg>
